@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid darkmagenta;
+  background-color: pink;
+  padding: 20px;
+  border-radius: 15px;
+  /* max-width: 500px; */
+}
+.img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.btn {
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+.btn:hover {
+  background-color: aqua;
+  color: black;
+}
